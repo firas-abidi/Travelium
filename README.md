@@ -4,7 +4,7 @@
 
 **Every trip you've taken, on one map.**
 
-👉 **[travelium.app](https://travelium.app)**
+**[travelium.app](https://travelium.app)**
 
 Travelium draws every way you travel, flights, trains, buses, drives, walks, bike rides and ferries, on one living map. Add a trip in seconds, watch your map grow, and share it.
 
