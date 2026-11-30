@@ -20,12 +20,24 @@ Travelium draws every way you travel, flights, trains, buses, drives, walks, bik
 - Works on any device, even offline
 - Private by default, no tracking
 
+<p align="center"><img src="img/spin.webp" width="360" alt="Travelium globe spinning" /></p>
+
 ## Screenshots
 
+### Your trips
 | | |
 |---|---|
-| ![Trip card](img/card.jpg) | ![Stats](img/stats.jpg) |
-| ![Night style](img/look-night.jpg) | ![Satellite style](img/look-satellite.jpg) |
+| ![Trip card: a flight drawn on the map](img/card.jpg) | ![Timeline of all your trips](img/timeline.jpg) |
+| ![Stats: countries, kilometres, flights](img/stats.jpg) | ![3D globe view](img/globe.jpg) |
+
+### Map styles
+| | |
+|---|---|
+| ![Night](img/look-night.jpg) | ![Satellite](img/look-satellite.jpg) |
+| ![Atlas](img/look-atlas.jpg) | ![Heatmap](img/look-heatmap.jpg) |
+
+### Share card
+<p align="center"><img src="img/sharecard.png" width="360" alt="Share card" /></p>
 
 <p align="center"><img src="img/phone.jpg" width="300" alt="Travelium on a phone" /></p>
 
